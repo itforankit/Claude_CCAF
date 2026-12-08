@@ -1,0 +1,72 @@
+COMPANY DIRECTORY - Q4 2024
+
+Executive Team:
+- Sarah Chen (CEO, Chief Executive Officer)
+  Email: sarah.chen@techcorp.com
+  Phone: (415) 555-0101
+  Department: Executive
+  Reports: Board of Directors
+
+- Marcus Johnson (CTO, Chief Technology Officer)
+  Email: marcus.johnson@techcorp.com
+  Phone: (415) 555-0102
+  Department: Engineering
+  Reports: Sarah Chen
+
+- Patricia Williams (CFO, Chief Financial Officer)
+  Email: patricia.williams@techcorp.com
+  Phone: (415) 555-0103
+  Department: Finance
+  Reports: Sarah Chen
+
+Engineering Leadership:
+- David Rodriguez (VP Engineering)
+  Email: david.rodriguez@techcorp.com
+  Phone: (415) 555-0104
+
+- Emily Foster (Engineering Manager)
+  Email: emily.foster@techcorp.com
+  Phone: (415) 555-0105
+
+Sales & Business Development:
+- James Mitchell (VP Sales)
+  Email: james.mitchell@techcorp.com
+  Phone: (415) 555-0106
+
+- Lisa Anderson (Sales Manager, Enterprise)
+  Email: lisa.anderson@techcorp.com
+  Phone: (415) 555-0107
+
+Financial Summary - Q4 2024:
+Period: October 1 - December 31, 2024
+Total Revenue: $4,250,000
+Operating Expenses: $3,100,000
+Cost of Goods Sold: $1,200,000
+Gross Profit: $3,050,000
+Operating Income: $950,000
+Net Profit: $750,000
+Profit Margin: 17.6%
+
+Revenue by Department:
+- Enterprise Sales: $2,500,000 (58.8%)
+- Mid-Market Sales: $1,200,000 (28.2%)
+- SMB Sales: $550,000 (12.9%)
+
+Expense Breakdown:
+- Salaries & Benefits: $2,000,000
+- Cloud Infrastructure: $600,000
+- Marketing & Sales: $350,000
+- R&D: $150,000
+
+Key Metrics:
+- Total Employees: 125
+- Customer Count: 847
+- Monthly Recurring Revenue (MRR): $1,400,000
+- Annual Recurring Revenue (ARR): $16,800,000
+- Customer Retention Rate: 94.2%
+
+Important Dates:
+- Board Meeting: January 15, 2025, 10:00 AM
+- Quarterly Planning: January 22, 2025, 2:00 PM
+- Investor Call: January 29, 2025, 3:00 PM
+- Product Launch: February 10, 2025

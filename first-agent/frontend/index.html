@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Agent - Multi-Agent AI Platform</title>
+    <link rel="stylesheet" href="/css/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/marked@12.0.1/marked.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🤖 First Agent</h1>
+            <p class="subtitle">Enterprise Multi-Agent AI Platform</p>
+            <div id="status" class="status">● Ready</div>
+        </header>
+
+        <main class="main">
+            <!-- Left Panel: Agent Selection & Input -->
+            <section class="left-panel">
+                <div class="agent-selector">
+                    <h2>Select Agent</h2>
+                    <div id="agentCards" class="agent-cards">
+                        <!-- Agent cards loaded via JS -->
+                    </div>
+                </div>
+
+                <div class="input-section">
+                    <h3>Message</h3>
+                    <textarea
+                        id="userInput"
+                        class="input-textarea"
+                        placeholder="Enter your request (e.g., 'Read and summarize research_paper.txt' or 'Analyze this code for security issues')"
+                        rows="8"
+                    ></textarea>
+
+                    <button id="runBtn" class="btn btn-primary" disabled>
+                        Run Agent
+                    </button>
+                    <button id="clearBtn" class="btn btn-secondary">Clear</button>
+                </div>
+            </section>
+
+            <!-- Right Panel: Results -->
+            <section class="right-panel">
+                <div class="tabs">
+                    <button class="tab active" data-tab="log">Tool Log</button>
+                    <button class="tab" data-tab="result">Result</button>
+                </div>
+
+                <div id="log" class="tab-content active">
+                    <div id="toolLog" class="tool-log">
+                        <div class="log-item info">
+                            <span class="log-icon">ℹ️</span>
+                            <div>
+                                <strong>Ready</strong>
+                                <p>Select an agent and enter your message to get started</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="result" class="tab-content">
+                    <div id="resultPanel" class="result-panel">
+                        <p class="placeholder">Results will appear here</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="/js/streaming.js"></script>
+    <script src="/js/app.js"></script>
+</body>
+</html>
